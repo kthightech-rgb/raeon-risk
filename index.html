@@ -129,7 +129,7 @@ footer{color:var(--sub);font-size:13.5px;text-align:center;margin:18px 0 8px}
 <body>
 <header><div class="in">
   <div id="fsCtl">글자 <button data-z="1">보통</button><button data-z="1.12">크게</button><button data-z="1.25">아주 크게</button></div>
-  <span class="badge">2027.1.1. 과태료 시행 대비</span><span class="badge">고용노동부고시 제2026-73호 반영</span><span class="badge">v2.0 · 법령 기준일 2026.11.15.</span>
+  <span class="badge">2027.1.1. 과태료 시행 대비</span><span class="badge">고용노동부고시 제2026-73호 반영</span><span class="badge">v2.1 · 법령 기준일 2026.12.4.</span>
   <h1>위험성평가 도우미 래온</h1>
   <p>공동주택 관리사무소장을 위한 위험성평가 따라하기 — 단지 자동조회 · 법령 실시간 확인 · 휴대폰 현장판정 · 실시규정(Word) · 평가표(Excel)</p>
 </div></header>
@@ -230,10 +230,12 @@ footer{color:var(--sub);font-size:13.5px;text-align:center;margin:18px 0 8px}
   <div class="hero"><div class="no">4</div><div><h2>실시규정·일정 공지</h2><p>법령이 바뀌었는지 먼저 확인하고, 실시규정을 만들어 결재·게시한 뒤 근로자에게 일정을 알립니다.</p></div></div>
   <div class="card">
     <h3>법령·고시 개정 확인</h3>
-    <p class="hint">국가법령정보센터에서 현행 법령을 조회해 이 앱의 기준(2026.11.15.)과 비교합니다.</p>
+    <p class="hint">국가법령정보센터에서 현행 법령을 조회해 이 앱의 기준(2026.12.4.)과 비교합니다.</p>
     <div class="btns" style="margin-top:0"><button class="btn pri" id="btnLaw">지금 확인하기</button><span class="muted" id="lawAt"></span></div>
     <div id="lawBox"></div>
     <div class="box y"><b>시행 예정 개정 안내</b> — 산업안전보건법 일부개정(법률 제22122호, 2026.10.27. 공포)으로 <b>2027.4.28.부터</b> 근로자·근로자대표가 급박한 위험이 있거나 우려될 때 사업주에게 작업중지 등 조치를 요구할 수 있고, 용역(관계수급인) 근로자는 도급인(관리주체)에게도 요구할 수 있습니다(제51조제2항~제5항). 시행일 전이므로 실시규정에는 아직 넣지 않았습니다. 시행 전에 규정 보완 여부를 확인하세요.</div>
+    <div class="box y"><b>시행 예정 개정 안내 ②</b> 산업안전보건법 일부개정(법률 제21853호, 2026.7.7. 공포)으로 <b>2027.1.8.부터</b> 외국인근로자(고용허가제 등)를 채용하는 사업주는 그 근로자가 「외국인근로자 기초안전보건교육」을 이수하도록 해야 하고, 위반하면 과태료가 부과됩니다(제31조의2, 시행 이후 채용하는 경우부터 적용). 미화·경비 등에 외국인근로자를 채용할 계획이면 ⑦ 교육 기록에 이수 여부를 함께 남기세요.</div>
+    <p class="hint">2026.12.3. 시행 「산업안전보건법 시행규칙」 개정(고용노동부령 제488호)은 특수형태근로종사자 교육 비고 등에 관한 것으로, 위험성평가 조문(제37조~제37조의4)은 바뀌지 않았습니다.</p>
   </div>
   <div class="card">
     <h3>실시규정 만들기</h3>
@@ -333,7 +335,7 @@ footer{color:var(--sub);font-size:13.5px;text-align:center;margin:18px 0 8px}
   <b>과태료</b>(시행령 별표 35) 위험성평가 미실시 1차 500만원·2차 700만원·3차 1,000만원 / 근로자 미참여 150·300·500만원 / 기록·보존 위반 50·150·300만원 — 상시근로자 50인 이상 2027.1.1., 50인 미만 2028.1.1.부터<br>
   <b>참고</b> 2026 건물관리업 안전보건 우수사례집(대한주택관리사협회) 개선사례 반영. 이 도구의 산출물은 작성 보조용이며, 최종 내용은 사업주·관리사무소장이 확인해야 합니다. "참고등급"은 예시이므로 반드시 현장에서 판정하세요.
 </div>
-<footer>래온(來On) 공동주택 AI 실무 · 위험성평가 도우미 래온 v2.0 · 법령 기준일 2026.11.15.</footer>
+<footer>래온(來On) 공동주택 AI 실무 · 위험성평가 도우미 래온 v2.1 · 법령 기준일 2026.12.4.</footer>
 </main>
 <div class="nav"><button class="btn" id="prev">◀ 이전</button><button class="btn" id="sample">예시로 채워보기</button><button class="btn pri" id="next">다음 ▶</button></div>
 
@@ -976,7 +978,7 @@ function buildWorkbook(d, RA, ExcelJS){
     s1.getCell(r,1).value=x[0]; s1.getCell(r,1).fill=HEAD; s1.getCell(r,1).font={name:F,size:10,bold:true}; s1.getCell(r,1).border=B; s1.getCell(r,1).alignment={horizontal:'center',vertical:'middle'};
     s1.mergeCells(r,2,r,4); var c=s1.getCell(r,2); c.value=x[1]||'-'; c.font={name:F,size:10}; c.border=B; c.alignment={wrapText:true,vertical:'middle'}; if(s1.getRow(r).height<36) s1.getRow(r).height=36; r++; });
   r++;
-  note(s1, r, 4, '※ 근거: 산업안전보건법 제36조, 같은 법 시행규칙 제37조~제37조의4, 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호). 기록은 3년간 보존합니다. (법령 기준일 2026.11.15. · 위험성평가 도우미 래온 v2.0)'); r++;
+  note(s1, r, 4, '※ 근거: 산업안전보건법 제36조, 같은 법 시행규칙 제37조~제37조의4, 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호). 기록은 3년간 보존합니다. (법령 기준일 2026.12.4. · 위험성평가 도우미 래온 v2.0)'); r++;
   note(s1, r, 4, '※ 과태료(법 제175조): 상시근로자 50인 이상 사업장 2027.1.1., 50인 미만 2028.1.1.부터 적용. 위탁관리 단지의 50인 산정 단위(단지/회사)는 관할 지방고용노동관서에 확인하세요.');
 
   // 2. 위험성평가표
@@ -1422,7 +1424,7 @@ var lawAuto=0;
 var LAWBASE=[
   {name:'산업안전보건법', q:'산업안전보건법', t:'law', pub:'20261027', no:'법률 제22122호'},
   {name:'산업안전보건법 시행령', q:'산업안전보건법 시행령', t:'law', pub:'20260728', no:''},
-  {name:'산업안전보건법 시행규칙', q:'산업안전보건법 시행규칙', t:'law', pub:'20260728', no:''},
+  {name:'산업안전보건법 시행규칙', q:'산업안전보건법 시행규칙', t:'law', pub:'20261202', no:'고용노동부령 제488호'},
   {name:'산업안전보건기준에 관한 규칙', q:'산업안전보건기준에 관한 규칙', t:'law', pub:'20250901', no:''},
   {name:'사업장 위험성평가에 관한 지침', q:'사업장 위험성평가에 관한 지침', t:'admrul', pub:'20261104', no:'고용노동부고시 제2026-73호'}
 ];
