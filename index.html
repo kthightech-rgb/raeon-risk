@@ -978,7 +978,7 @@ function buildWorkbook(d, RA, ExcelJS){
     s1.getCell(r,1).value=x[0]; s1.getCell(r,1).fill=HEAD; s1.getCell(r,1).font={name:F,size:10,bold:true}; s1.getCell(r,1).border=B; s1.getCell(r,1).alignment={horizontal:'center',vertical:'middle'};
     s1.mergeCells(r,2,r,4); var c=s1.getCell(r,2); c.value=x[1]||'-'; c.font={name:F,size:10}; c.border=B; c.alignment={wrapText:true,vertical:'middle'}; if(s1.getRow(r).height<36) s1.getRow(r).height=36; r++; });
   r++;
-  note(s1, r, 4, '※ 근거: 산업안전보건법 제36조, 같은 법 시행규칙 제37조~제37조의4, 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호). 기록은 3년간 보존합니다. (법령 기준일 2026.12.12. · 위험성평가 도우미 래온 v2.0)'); r++;
+  note(s1, r, 4, '※ 근거: 산업안전보건법 제36조, 같은 법 시행규칙 제37조~제37조의4, 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호). 기록은 3년간 보존합니다. (법령 기준일 2026.12.12. · 위험성평가 도우미 래온 v2.1)'); r++;
   note(s1, r, 4, '※ 과태료(법 제175조): 상시근로자 50인 이상 사업장 2027.1.1., 50인 미만 2028.1.1.부터 적용. 위탁관리 단지의 50인 산정 단위(단지/회사)는 관할 지방고용노동관서에 확인하세요.');
 
   // 2. 위험성평가표
